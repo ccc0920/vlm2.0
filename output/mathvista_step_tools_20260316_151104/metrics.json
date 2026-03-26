@@ -1,0 +1,50 @@
+{
+  "total": 1477,
+  "evaluated": 1477,
+  "correct": 871,
+  "accuracy": 0.5897088693297224,
+  "by_category": {
+    "algebraic reasoning": {
+      "total": 281,
+      "evaluated": 281,
+      "correct": 170,
+      "accuracy": 0.604982206405694
+    },
+    "arithmetic reasoning": {
+      "total": 353,
+      "evaluated": 353,
+      "correct": 200,
+      "accuracy": 0.56657223796034
+    },
+    "geometry reasoning": {
+      "total": 239,
+      "evaluated": 239,
+      "correct": 132,
+      "accuracy": 0.5523012552301255
+    },
+    "logical reasoning": {
+      "total": 37,
+      "evaluated": 37,
+      "correct": 9,
+      "accuracy": 0.24324324324324326
+    },
+    "numeric commonsense": {
+      "total": 144,
+      "evaluated": 144,
+      "correct": 60,
+      "accuracy": 0.4166666666666667
+    },
+    "scientific reasoning": {
+      "total": 122,
+      "evaluated": 122,
+      "correct": 78,
+      "accuracy": 0.639344262295082
+    },
+    "statistical reasoning": {
+      "total": 301,
+      "evaluated": 301,
+      "correct": 222,
+      "accuracy": 0.7375415282392026
+    }
+  }
+}

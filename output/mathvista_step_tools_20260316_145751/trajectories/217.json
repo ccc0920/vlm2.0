@@ -1,0 +1,12 @@
+{
+  "final_answer": "2",
+  "steps": [
+    {
+      "step_id": 0,
+      "llm_output": "Thought: The image shows a graph of a function with a maximum point at (3, 18). Since the graph is a parabola opening downwards, it represents a quadratic function. The degree of a quadratic function is 2.\n\nCode:\n```py\nfinal_answer(2)\n```",
+      "rationale": "The image shows a graph of a function with a maximum point at (3, 18). Since the graph is a parabola opening downwards, it represents a quadratic function. The degree of a quadratic function is 2.",
+      "code": "final_answer(2)",
+      "observation": "Final Answer: 2"
+    }
+  ]
+}

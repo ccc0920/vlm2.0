@@ -1,0 +1,34 @@
+model:
+  backend: local_vllm
+  model_name: qwen3-vl-8b-instruct
+  base_url: http://127.0.0.1:8000/v1
+  api_key: EMPTY
+  temperature: 0.2
+  max_new_tokens: 768
+
+caption_model:
+  model_name: qwen3-vl-8b-instruct
+  base_url: http://127.0.0.1:8000/v1
+  api_key: EMPTY
+  temperature: 0.1
+  max_new_tokens: 384
+
+planner_model:
+  model_name: qwen3-vl-8b-instruct
+  base_url: http://127.0.0.1:8000/v1
+  api_key: EMPTY
+  temperature: 0.1
+  max_new_tokens: 768
+
+agent:
+  max_steps: 8
+  verbose: true
+  tool_mode: react_code
+
+tools:
+  enable_visual_qa: true
+  enable_calculator: true
+  enable_text_reader: true
+
+run:
+  save_trajectories: true
